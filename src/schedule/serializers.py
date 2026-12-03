@@ -216,7 +216,7 @@ class ScheduleEntrySerializer(serializers.HyperlinkedModelSerializer):
         if "validate_only" in data and data["validate_only"] is not True:
             data.pop("validate_only")
 
-        if not isinstance(data[parameters], dict):
+        if not isinstance(data['parameters'], dict):
             raise serializers.ValidationError("Parameters must be a JSON object.")
 
         return data
@@ -240,7 +240,7 @@ class ScheduleEntrySerializer(serializers.HyperlinkedModelSerializer):
         """Remove fields not part of SigMF"""
         filtered_data = {}
         data = self.data
-        FIELDS_TO_INCLUDE = ["id", "name", "start", "stop", "interval", "priority"]
+        FIELDS_TO_INCLUDE = ["id", "name", "start", "stop", "interval", "priority", "parameters"]
         for field in FIELDS_TO_INCLUDE:
             if field in data:
                 filtered_data[field] = data[field]
