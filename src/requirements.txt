@@ -142,9 +142,9 @@ ruamel-yaml-clib==0.2.8
     # via ruamel-yaml
 scipy==1.13.1
     # via scos-actions
-scos-actions @ git+https://github.com/NTIA/scos-actions@BitWidth
+scos-actions @ git+https://github.com/NTIA/scos-actions@parameterized-actions
     # via scos-tekrsa
-scos-tekrsa @ git+https://github.com/NTIA/scos-tekrsa@ubuntu24.04
+scos-tekrsa @ git+https://github.com/NTIA/scos-tekrsa@parameterized-actions
     # via -r requirements.in
 sigmf @ git+https://github.com/NTIA/SigMF@multi-recording-archive-toml
     # via scos-actions

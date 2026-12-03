@@ -241,11 +241,11 @@ scipy==1.13.1
     # via
     #   -r requirements.txt
     #   scos-actions
-scos-actions @ git+https://github.com/NTIA/scos-actions@BitWidth
+scos-actions @ git+https://github.com/NTIA/scos-actions@parameterized-actions
     # via
     #   -r requirements.txt
     #   scos-tekrsa
-scos-tekrsa @ git+https://github.com/NTIA/scos-tekrsa@ubuntu24.04
+scos-tekrsa @ git+https://github.com/NTIA/scos-tekrsa@parameterized-actions
     # via -r requirements.txt
 sigmf @ git+https://github.com/NTIA/SigMF@multi-recording-archive-toml
     # via
