@@ -216,6 +216,9 @@ class ScheduleEntrySerializer(serializers.HyperlinkedModelSerializer):
         if "validate_only" in data and data["validate_only"] is not True:
             data.pop("validate_only")
 
+        if not isinstance(data[parameters], dict):
+            raise serializers.ValidationError("Parameters must be a JSON object.")
+
         return data
 
     def get_task_results(self, obj):

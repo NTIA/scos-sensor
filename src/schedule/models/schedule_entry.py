@@ -134,7 +134,7 @@ class ScheduleEntry(models.Model):
         auto_now=True, help_text="The date the entry was modified"
     )
     parameters = models.JSONField(default=dict, blank=True)
-    
+
     owner = models.ForeignKey(
         "authentication.User",
         editable=False,
