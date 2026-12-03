@@ -132,6 +132,7 @@ class ScheduleEntrySerializer(serializers.HyperlinkedModelSerializer):
     created = ISOMillisecondDateTimeFormatField(
         read_only=True, help_text="The date the entry was created"
     )
+    parameters = serializers.JSONField()
 
     class Meta:
         model = ScheduleEntry
@@ -153,6 +154,7 @@ class ScheduleEntrySerializer(serializers.HyperlinkedModelSerializer):
             "owner",
             "task_results",
             "validate_only",
+            "parameters",
         )
         extra_kwargs = {
             "self": {
